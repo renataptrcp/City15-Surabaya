@@ -10,6 +10,7 @@ import streamlit as st
 from citydata import db, ui
 
 ui.setup("Area Profile")
+st.page_link("pages/04_Add_Business.py", label="＋ Add Your Business · Ajukan lokasi usaha")
 
 FILE_PENGAJUAN = Path(__file__).resolve().parent.parent / "data" / "pengajuan_usaha.csv"
 PUSAT = (-7.2575, 112.7521)  # pusat Kota Surabaya

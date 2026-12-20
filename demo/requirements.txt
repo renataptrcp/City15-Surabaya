@@ -7,3 +7,4 @@ shapely==2.2.0
 pyproj==3.8.0
 pandas==2.3.3
 requests==2.34.2
+psycopg[binary]>=3.2,<4

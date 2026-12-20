@@ -58,6 +58,7 @@ MENU = [
     ("Explore Map", "pages/01_Explore.py"),
     ("City15 Analysis", "pages/02_City15_Analysis.py"),
     ("Area Profile", "pages/03_Area_Profile.py"),
+    ("Add Your Business", "pages/04_Add_Business.py"),
     ("Data & Services", "pages/05_Data_Services.py"),
 ]
 
@@ -148,7 +149,7 @@ def esc(teks) -> str:
 
 def _navbar(aktif: str):
     with st.container(key="c15nav"):
-        cols = st.columns([2.1, 1, 1.25, 1.45, 1.25, 1.45, 1.4], vertical_alignment="center", gap="small")
+        cols = st.columns([2.1, 1, 1.25, 1.45, 1.25, 1.9, 1.45, 1.4], vertical_alignment="center", gap="small")
         cols[0].markdown(
             '<div class="c15-logo">'
             '<svg width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="Logo City15">'
@@ -158,13 +159,13 @@ def _navbar(aktif: str):
             '<div><b>city15</b><small>Everything closer to you</small></div></div>',
             unsafe_allow_html=True,
         )
-        for col, (nama, path) in zip(cols[1:6], MENU):
+        for col, (nama, path) in zip(cols[1:7], MENU):
             with col:
                 if nama == aktif:
                     st.markdown(f'<div class="c15-nav-on">{esc(nama)}</div>', unsafe_allow_html=True)
                 else:
                     st.page_link(path, label=nama)
-        cols[6].markdown('<div class="c15-kota">Kota Surabaya</div>', unsafe_allow_html=True)
+        cols[7].markdown('<div class="c15-kota">Kota Surabaya</div>', unsafe_allow_html=True)
 
 
 def setup(title: str):
