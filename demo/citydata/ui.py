@@ -58,7 +58,6 @@ MENU = [
     ("Explore Map", "pages/01_Explore.py"),
     ("City15 Analysis", "pages/02_City15_Analysis.py"),
     ("Area Profile", "pages/03_Area_Profile.py"),
-    ("Add Your Business", "pages/04_Add_Business.py"),
     ("Data & Services", "pages/05_Data_Services.py"),
 ]
 
