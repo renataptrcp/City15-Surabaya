@@ -1,0 +1,4 @@
+[out:json][timeout:120];
+{{geocodeArea:Kota Surabaya, Jawa Timur, Indonesia}}->.a;
+nwr["leisure"~"^(park|playground|sports_centre|pitch)$"](area.a);
+out geom;

@@ -1,0 +1,7 @@
+[out:json][timeout:90];
+rel(8225862)->.kota;
+.kota map_to_area -> .a;
+(
+nwr["amenity"~"^(childcare|college|kindergarten|language_school|music_school|school|training|university)$"](area.a);
+);
+out geom;

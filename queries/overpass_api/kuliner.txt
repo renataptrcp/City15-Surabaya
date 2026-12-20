@@ -1,0 +1,8 @@
+[out:json][timeout:90];
+rel(8225862)->.kota;
+.kota map_to_area -> .a;
+(
+nwr["amenity"~"^(cafe|fast_food|food_court|restaurant)$"](area.a);
+nwr["shop"~"^(deli)$"](area.a);
+);
+out geom;

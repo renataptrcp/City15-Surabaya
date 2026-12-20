@@ -1,0 +1,10 @@
+[out:json][timeout:90];
+rel(8225862)->.kota;
+.kota map_to_area -> .a;
+(
+nwr["highway"~"^(bus_stop)$"](area.a);
+nwr["amenity"~"^(bus_station|ferry_terminal)$"](area.a);
+nwr["public_transport"~"^(platform|station|stop_position)$"](area.a);
+nwr["railway"~"^(halt|station|tram_stop)$"](area.a);
+);
+out geom;

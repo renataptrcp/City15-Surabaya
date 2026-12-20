@@ -1,0 +1,4 @@
+[out:json][timeout:120];
+{{geocodeArea:Kota Surabaya, Jawa Timur, Indonesia}}->.a;
+rel(area.a)["boundary"="administrative"]["admin_level"="6"];
+out geom;

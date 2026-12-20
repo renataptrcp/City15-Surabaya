@@ -1,0 +1,4 @@
+[out:json][timeout:120];
+{{geocodeArea:Kota Surabaya, Jawa Timur, Indonesia}}->.a;
+nwr["amenity"~"^(school|university|college|kindergarten)$"](area.a);
+out geom;

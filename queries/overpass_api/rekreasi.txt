@@ -1,0 +1,8 @@
+[out:json][timeout:90];
+rel(8225862)->.kota;
+.kota map_to_area -> .a;
+(
+nwr["leisure"~"^(fitness_centre|garden|park|pitch|playground|recreation_ground|sports_centre|stadium|swimming_pool|water_park)$"](area.a);
+nwr["tourism"~"^(aquarium|museum|theme_park|zoo)$"](area.a);
+);
+out geom;

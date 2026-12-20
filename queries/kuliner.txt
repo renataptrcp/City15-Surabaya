@@ -1,0 +1,4 @@
+[out:json][timeout:120];
+{{geocodeArea:Kota Surabaya, Jawa Timur, Indonesia}}->.a;
+nwr["amenity"~"^(restaurant|fast_food|cafe|food_court)$"](area.a);
+out geom;

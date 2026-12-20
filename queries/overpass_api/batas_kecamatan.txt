@@ -1,0 +1,5 @@
+[out:json][timeout:90];
+rel(8225862)->.kota;
+.kota map_to_area -> .a;
+(.kota; rel(area.a)["boundary"="administrative"]["admin_level"="6"];);
+out geom;

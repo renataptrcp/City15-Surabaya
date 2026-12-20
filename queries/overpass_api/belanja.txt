@@ -1,0 +1,8 @@
+[out:json][timeout:90];
+rel(8225862)->.kota;
+.kota map_to_area -> .a;
+(
+nwr["shop"~"^(convenience|supermarket)$"](area.a);
+nwr["amenity"~"^(marketplace)$"](area.a);
+);
+out geom;
