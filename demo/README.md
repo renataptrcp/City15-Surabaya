@@ -1,5 +1,4 @@
 # City15 — Add Your Business
-Adaptasi proyek kelompok https://github.com/triyadijasmine3-ship-it/city15
 Data © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright). Basis data turunan city15.gpkg juga tersedia di bawah ODbL 1.0.
 
 Unggah folder demo ke root repo. Gunakan demo/app.py pada Python 3.12. Pastikan demo/city15.gpkg ada. Tanpa Secrets, SQLite di direktori sementara hanya untuk simulasi. Pengajuan tidak otomatis mengubah peta atau skor.
